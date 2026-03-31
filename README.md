@@ -248,3 +248,7 @@ Course.Builder.build() method includes assertions for validation.
 Enabling Assertions: To run the application with assertions enabled (which validates course creation logic), use the -ea flag: java -ea CCRMProject.
 
 File Paths: The application will create app-data and backups directories in the location where it is run. The data import expects a path relative to the runtime location (e.g., test-data/courses.csv).
+
+AUTHOR:
+Aaryan Inzalkar 
+24BAI10710
